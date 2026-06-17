@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drameeo / Serivia - Streaming App</title>
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i data-lucide="monitor-play"></i>
+                <span>Serivia</span>
+            </div>
+            
+            <div class="menu-section">
+                <p class="menu-title">Menu</p>
+                <nav class="nav-menu">
+                    <a href="#" class="nav-item active">
+                        <i data-lucide="home"></i>
+                        <span>Home</span>
+                    </a>
+                    <a href="#" class="nav-item">
+                        <i data-lucide="compass"></i>
+                        <span>Explore</span>
+                    </a>
+                    <a href="#" class="nav-item">
+                        <i data-lucide="heart"></i>
+                        <span>Favorites</span>
+                    </a>
+                    <a href="#" class="nav-item">
+                        <i data-lucide="trending-up"></i>
+                        <span>Trending</span>
+                    </a>
+                </nav>
+            </div>
+
+            <div class="menu-section">
+                <p class="menu-title">General</p>
+                <nav class="nav-menu">
+                    <a href="#" class="nav-item">
+                        <i data-lucide="settings"></i>
+                        <span>Settings</span>
+                    </a>
+                    <a href="#" class="nav-item">
+                        <i data-lucide="help-circle"></i>
+                        <span>Support</span>
+                    </a>
+                    <a href="#" class="nav-item logout">
+                        <i data-lucide="log-out"></i>
+                        <span>Logout</span>
+                    </a>
+                </nav>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="top-header">
+                <div class="search-bar">
+                    <i data-lucide="search"></i>
+                    <input type="text" placeholder="Movies, series, shows...">
+                    <i data-lucide="sliders-horizontal"></i>
+                </div>
+                
+                <div class="user-profile">
+                    <button class="icon-btn"><i data-lucide="bell"></i></button>
+                    <div class="avatar-container">
+                        <img src="https://i.pravatar.cc/150?img=11" alt="User Avatar" class="avatar">
+                        <div class="user-info">
+                            <span class="user-name">Yuki R.</span>
+                            <span class="user-plan">Premium</span>
+                        </div>
+                        <i data-lucide="chevron-down"></i>
+                    </div>
+                </div>
+            </header>
+
+            <div class="scrollable-content">
+                <!-- Hero Banner -->
+                <section class="hero-banner">
+                    <img src="https://images.unsplash.com/photo-1605806616949-1e87b487cb2a?q=80&w=2070&auto=format&fit=crop" alt="Hero Background" class="hero-bg">
+                    <div class="hero-overlay"></div>
+                    <div class="hero-content">
+                        <div class="hero-tags">
+                            <span class="tag">Now Trending</span>
+                            <span class="tag outline">Fantasy</span>
+                            <span class="tag outline">Adventure</span>
+                        </div>
+                        <h1 class="hero-title">Dimensional Kids on an Adventure</h1>
+                        <p class="hero-desc">When two curious kids stumble into a hidden portal, they travel across magical dimensions while trying to find their way home...</p>
+                        <div class="hero-actions">
+                            <button class="btn btn-primary">
+                                <i data-lucide="play" fill="currentColor"></i> Watch Now
+                            </button>
+                            <button class="btn btn-secondary btn-icon">
+                                <i data-lucide="plus"></i>
+                            </button>
+                            <button class="btn btn-secondary btn-icon">
+                                <i data-lucide="more-horizontal"></i>
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Category Filters -->
+                <section class="category-filters">
+                    <button class="filter-btn">Trending</button>
+                    <button class="filter-btn">Adventure</button>
+                    <button class="filter-btn active">Action</button>
+                    <button class="filter-btn">Comedy</button>
+                    <button class="filter-btn">Crime</button>
+                    <button class="filter-btn">Drama</button>
+                    <button class="filter-btn">Fantasy</button>
+                    <button class="filter-btn">Horror</button>
+                </section>
+
+                <!-- Carousel: Continue Watching -->
+                <section class="carousel-section">
+                    <div class="section-header">
+                        <h2>Continue Watching</h2>
+                        <a href="#" class="see-all">See All</a>
+                    </div>
+                    <div class="carousel-container" id="continue-watching">
+                        <!-- Card 1 -->
+                        <div class="card continue-card">
+                            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=1925&auto=format&fit=crop" alt="Midnight Mischief Squad">
+                            <div class="card-overlay">
+                                <div class="card-info">
+                                    <h3>Midnight Mischief Squad</h3>
+                                    <div class="card-meta">
+                                        <span>S1, Ep-3</span>
+                                        <span>30min 55sec</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 60%;"></div>
+                                    </div>
+                                </div>
+                                <button class="play-btn-small"><i data-lucide="play" fill="currentColor"></i></button>
+                            </div>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="card continue-card">
+                            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1964&auto=format&fit=crop" alt="Legends of the Emerald Mist">
+                            <div class="card-overlay">
+                                <div class="card-info">
+                                    <h3>Legends of the Emerald Mist</h3>
+                                    <div class="card-meta">
+                                        <span>S1, Ep-3</span>
+                                        <span>30min 55sec</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 25%;"></div>
+                                    </div>
+                                </div>
+                                <button class="play-btn-small"><i data-lucide="play" fill="currentColor"></i></button>
+                            </div>
+                        </div>
+                        <!-- Card 3 -->
+                        <div class="card continue-card">
+                            <img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?q=80&w=1974&auto=format&fit=crop" alt="Rise of the Last Guardian">
+                            <div class="card-overlay">
+                                <div class="card-info">
+                                    <h3>Rise of the Last Guardian</h3>
+                                    <div class="card-meta">
+                                        <span>S1, Ep-3</span>
+                                        <span>30min 55sec</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 80%;"></div>
+                                    </div>
+                                </div>
+                                <button class="play-btn-small"><i data-lucide="play" fill="currentColor"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Carousel: You Might Like -->
+                <section class="carousel-section">
+                    <div class="section-header">
+                        <h2>You Might Like</h2>
+                        <div class="carousel-nav">
+                            <button class="nav-btn prev-btn"><i data-lucide="chevron-left"></i></button>
+                            <button class="nav-btn next-btn"><i data-lucide="chevron-right"></i></button>
+                        </div>
+                    </div>
+                    <div class="carousel-container" id="might-like">
+                        <!-- Card 1 -->
+                        <div class="card poster-card">
+                            <img src="https://images.unsplash.com/photo-1535016120720-40c746a39228?q=80&w=1974&auto=format&fit=crop" alt="Movie 1">
+                            <div class="card-hover-overlay">
+                                <button class="play-btn-small"><i data-lucide="play" fill="currentColor"></i></button>
+                            </div>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="card poster-card">
+                            <img src="https://images.unsplash.com/photo-1509281373149-e957c6296406?q=80&w=2028&auto=format&fit=crop" alt="Movie 2">
+                            <div class="card-hover-overlay">
+                                <button class="play-btn-small"><i data-lucide="play" fill="currentColor"></i></button>
+                            </div>
+                        </div>
+                        <!-- Card 3 -->
+                        <div class="card poster-card">
+                            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?q=80&w=2070&auto=format&fit=crop" alt="Movie 3">
+                            <div class="card-hover-overlay">
+                                <button class="play-btn-small"><i data-lucide="play" fill="currentColor"></i></button>
+                            </div>
+                        </div>
+                        <!-- Card 4 -->
+                        <div class="card poster-card">
+                            <img src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?q=80&w=2070&auto=format&fit=crop" alt="Movie 4">
+                            <div class="card-hover-overlay">
+                                <button class="play-btn-small"><i data-lucide="play" fill="currentColor"></i></button>
+                            </div>
+                        </div>
+                        <!-- Card 5 -->
+                        <div class="card poster-card">
+                            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?q=80&w=1974&auto=format&fit=crop" alt="Movie 5">
+                            <div class="card-hover-overlay">
+                                <button class="play-btn-small"><i data-lucide="play" fill="currentColor"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
